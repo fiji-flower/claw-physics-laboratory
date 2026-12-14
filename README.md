@@ -4,11 +4,13 @@
 
 `index.html` is one self-contained page with no build step and no dependency. Move the crane, drop the claw, and read the contact notes and field notes.
 
-## Live pages
+## Jump to the other labs
 
-- This prototype: https://fiji-flower.github.io/claw-physics-laboratory/
-- Plushie Anatomy Laboratory (prototype): https://fiji-flower.github.io/plushie-anatomy-lab/
+- Heaven with a Coin Slot (update): https://fiji-flower.github.io/heaven-with-a-coin-slot/
 - Ultimate Claw Unlock: https://fiji-flower.github.io/ultimate-claw-unlock/
+- Plushie Anatomy Laboratory (prototype): https://fiji-flower.github.io/plushie-anatomy-lab/
+
+These links also sit at the top of the page, next to the title.
 
 ## Note
 
